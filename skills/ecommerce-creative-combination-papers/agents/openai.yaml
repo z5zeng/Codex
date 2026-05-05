@@ -1,0 +1,6 @@
+interface:
+  display_name: "E-commerce Creative Papers"
+  short_description: "Weekly paper scout for creative combination optimization"
+  default_prompt: "Use $ecommerce-creative-combination-papers to find this week's new papers and export the Excel report."
+policy:
+  allow_implicit_invocation: true
